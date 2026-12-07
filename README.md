@@ -93,7 +93,7 @@ Rastro de odometria obtido após circular pelo ambiente em um prazo de 60 minuto
 
 <table>
   <tr>
-    <td align="center"><a href="https://www.linkedin.com/in/clistenes-bento-28430911b" target="_blank"><img src="https://user-images.githubusercontent.com/68859813/143960838-cdea45a4-ec09-4e60-8852-b3f1a75d9540.png" alt="Cístenes Grizafis Bento"></a></td>
+    <td align="center"><a href="https://www.linkedin.com/in/cl%C3%ADstenes-grizafis-bento-28430911b/" target="_blank"><img src="https://user-images.githubusercontent.com/68859813/143960838-cdea45a4-ec09-4e60-8852-b3f1a75d9540.png" alt="Cístenes Grizafis Bento"></a></td>
         <td align="center"><a href="https://www.linkedin.com/in/luiz-henrique-784b79b3" target="_blank"><img src="https://user-images.githubusercontent.com/68859813/143962162-d2e80e1c-da14-419b-af98-34b4ba4ec49e.png" alt="Luiz Henrique Pereira Isbaes"></a></td>
         <td align="center"><a href="https://www.linkedin.com/in/bruna-pereira-228272147" target="_blank"><img src="https://user-images.githubusercontent.com/68859813/143962146-768bf845-1ba4-48b8-bc1a-febf9809070c.png" alt="Bruna Pereira das Neves"></a></td>
         <td align="center"><a href="https://www.linkedin.com/in/ozeias-thomaz-likedin/b"><img src="https://user-images.githubusercontent.com/68859813/143962174-3fcb2e5c-6daa-48c5-8c83-7ec157e52d8c.png" alt="Ozeias Mateus Santos Thomaz"></a></td>
